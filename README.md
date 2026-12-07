@@ -8,4 +8,7 @@ Each app has its own folder, named after the app, with its own pages:
 
 A new app gets a new folder the same way (e.g. `mastersmith-lite/privacy-policy/`) and a line in `index.html`.
 Published addresses never change: an app's Play listing and the app itself link to them.
+The contact address (the public developer email shown on Google Play) is in each privacy policy and in
+`index.html`: when it changes in Play Console, change it everywhere here, and give a policy a new «Effective» date
+whenever its content changes.
 All pages share `style.css`. Plain HTML, no build step (`.nojekyll`).
